@@ -1,0 +1,6 @@
+{
+  "name": "Bavidex Fitness Catalog",
+  "description": "An interactive catalog, social profile analyzer, and AI equipment advisor for Bavidex Fitness Store.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
